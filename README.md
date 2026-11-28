@@ -181,6 +181,7 @@ Don't know where to begin? Choose the category that fits your product.
 58. **[Startup Tracker](https://startuptracker.io/)** — Resource for discovering and tracking startup companies.
 
 59. **[Startups Gallery](https://startups.gallery/)** — Gallery-style startup discovery website featuring emerging products.
+60. **[Makerora](https://themakerora.com)** — Startup discovery and submission directory where founders can list their products and get discovered. Free listing requires a verification badge.
 
 ---
 
