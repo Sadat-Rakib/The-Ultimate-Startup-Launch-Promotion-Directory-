@@ -6,7 +6,7 @@ A curated, organized collection of launch platforms, startup directories, AI too
 
 Whether you're building a **SaaS, AI tool, mobile app, developer tool, or side project**, this directory helps you find relevant places to reach your first users.
 
-**154 destinations · 10 categories · No duplicate entries**
+**155 destinations · 10 categories · No duplicate entries**
 
 > **Note:** This is a resource directory, not a list of guaranteed active submission forms. Some older platforms may be inactive, have changed their URLs, or require editorial approval. Check each site's current rules before submitting.
 
@@ -34,7 +34,7 @@ Don't know where to begin? Choose the category that fits your product.
 
 | Category | Links |
 |---|---:|
-| [1. Launch Platforms & Beta Discovery](#1-launch-platforms--beta-discovery) | 25 |
+| [1. Launch Platforms & Beta Discovery](#1-launch-platforms--beta-discovery) | 26 |
 | [2. Founder Communities & Publishing](#2-founder-communities--publishing) | 10 |
 | [3. Startup & SaaS Directories](#3-startup--saas-directories) | 24 |
 | [4. Software Reviews & Comparisons](#4-software-reviews--comparisons) | 23 |
@@ -44,13 +44,13 @@ Don't know where to begin? Choose the category that fits your product.
 | [8. Design & Specialist Resources](#8-design--specialist-resources) | 7 |
 | [9. SaaS Deals & Marketplaces](#9-saas-deals--marketplaces) | 5 |
 | [10. Reddit Communities](#10-reddit-communities) | 19 |
-| **Total** | **154** |
+| **Total** | **155** |
 
 ---
 
 ## 1. Launch Platforms & Beta Discovery
 
-**25 platforms · Best for:** Product launches, beta testers, early adopters, and initial feedback.
+**26 platforms · Best for:** Product launches, beta testers, early adopters, and initial feedback.
 
 1. **[Product Hunt](https://www.producthunt.com/)** — Launch your product in a well-known tech community and reach early adopters, makers, and potential customers.
 
@@ -102,31 +102,33 @@ Don't know where to begin? Choose the category that fits your product.
 
 25. **[Twelve Tools](https://www.twelve.tools/)** — Curated tool-discovery platform featuring useful software and startups.
 
+26. **[RadarMakers](https://radarmakers.com/submit)** — Free launch directory where independent makers list working products and collect ratings and comments.
+
 ---
 
 ## 2. Founder Communities & Publishing
 
 **10 platforms · Best for:** Building in public, networking, sharing progress, and attracting organic interest.
 
-26. **[Indie Hackers](https://www.indiehackers.com/)** — Community of independent founders sharing progress, revenue milestones, and startup lessons.
+27. **[Indie Hackers](https://www.indiehackers.com/)** — Community of independent founders sharing progress, revenue milestones, and startup lessons.
 
-27. **[Makers.dev](https://makers.dev/)** — Maker-oriented platform for showcasing projects and getting feedback; check current activity.
+28. **[Makers.dev](https://makers.dev/)** — Maker-oriented platform for showcasing projects and getting feedback; check current activity.
 
-28. **[Makerlog](https://getmakerlog.com/)** — Document your daily progress and connect with other people building products.
+29. **[Makerlog](https://getmakerlog.com/)** — Document your daily progress and connect with other people building products.
 
-29. **[WIP](https://wip.chat/)** — Build-in-public community where makers track progress and share what they're shipping.
+30. **[WIP](https://wip.chat/)** — Build-in-public community where makers track progress and share what they're shipping.
 
-30. **[Build In Public](https://buildinpublic.com/)** — Share your startup journey, development updates, and building experiences.
+31. **[Build In Public](https://buildinpublic.com/)** — Share your startup journey, development updates, and building experiences.
 
-31. **[SideProjectors](https://www.sideprojectors.com/)** — Showcase side projects, discover indie products, or explore opportunities to sell projects.
+32. **[SideProjectors](https://www.sideprojectors.com/)** — Showcase side projects, discover indie products, or explore opportunities to sell projects.
 
-32. **[GrowthHackers](https://growthhackers.com/)** — Community focused on marketing experiments, growth strategies, and customer acquisition.
+33. **[GrowthHackers](https://growthhackers.com/)** — Community focused on marketing experiments, growth strategies, and customer acquisition.
 
-33. **[Collaborizm](https://www.collaborizm.com/)** — Historical startup collaboration network; verify current activity.
+34. **[Collaborizm](https://www.collaborizm.com/)** — Historical startup collaboration network; verify current activity.
 
-34. **[Loop](https://app.loopinput.com/)** — Feedback-oriented platform from the original collection; verify current accessibility.
+35. **[Loop](https://app.loopinput.com/)** — Feedback-oriented platform from the original collection; verify current accessibility.
 
-35. **[DEV Community](https://dev.to/)** — Publish tutorials, technical articles, and product-building stories for developers.
+36. **[DEV Community](https://dev.to/)** — Publish tutorials, technical articles, and product-building stories for developers.
 
 ---
 
@@ -134,53 +136,53 @@ Don't know where to begin? Choose the category that fits your product.
 
 **24 platforms · Best for:** Startup listings, organic discovery, and potential referral traffic.
 
-36. **[Startup Buffer](https://startupbuffer.com/)** — General startup directory for showcasing new businesses and products.
+37. **[Startup Buffer](https://startupbuffer.com/)** — General startup directory for showcasing new businesses and products.
 
-37. **[Startup Stash](https://startupstash.com/)** — Curated collection of startup resources, products, and useful business tools.
+38. **[Startup Stash](https://startupstash.com/)** — Curated collection of startup resources, products, and useful business tools.
 
-38. **[Killer Startups](https://killerstartups.com/submit-startup/)** — Startup discovery and review platform featuring emerging businesses.
+39. **[Killer Startups](https://killerstartups.com/submit-startup/)** — Startup discovery and review platform featuring emerging businesses.
 
-39. **[Startup 88](https://startup88.com/)** — Startup directory that has historically featured new companies and products.
+40. **[Startup 88](https://startup88.com/)** — Startup directory that has historically featured new companies and products.
 
-40. **[StartupBase](https://startupbase.io/submit)** — Startup listing platform designed to improve early-stage product visibility.
+41. **[StartupBase](https://startupbase.io/submit)** — Startup listing platform designed to improve early-stage product visibility.
 
-41. **[StartupLister](https://startuplister.com/)** — Startup submission and promotional listing service.
+42. **[StartupLister](https://startuplister.com/)** — Startup submission and promotional listing service.
 
-42. **[Startup Ranking](https://www.startupranking.com/)** — Startup directory featuring company profiles and rankings.
+43. **[Startup Ranking](https://www.startupranking.com/)** — Startup directory featuring company profiles and rankings.
 
-43. **[Favird](https://favird.com/)** — Curated SaaS and marketing tools directory from the original resource collection.
+44. **[Favird](https://favird.com/)** — Curated SaaS and marketing tools directory from the original resource collection.
 
-44. **[SaaS Directory](https://saasdir.com/)** — Directory focused on SaaS product discovery; verify current submission access.
+45. **[SaaS Directory](https://saasdir.com/)** — Directory focused on SaaS product discovery; verify current submission access.
 
-45. **[All My Faves](https://www.allmyfaves.com/)** — Website discovery directory featuring useful online services.
+46. **[All My Faves](https://www.allmyfaves.com/)** — Website discovery directory featuring useful online services.
 
-46. **[All Startups](https://www.allstartups.info/Startups/Submit)** — Historical startup directory with a submission page.
+47. **[All Startups](https://www.allstartups.info/Startups/Submit)** — Historical startup directory with a submission page.
 
-47. **[All Top Startups](https://alltopstartups.com/submit-startup/)** — Startup-focused publication and directory for new businesses.
+48. **[All Top Startups](https://alltopstartups.com/submit-startup/)** — Startup-focused publication and directory for new businesses.
 
-48. **[Appvita](https://www.appvita.com/)** — Web application discovery and listing resource; verify activity.
+49. **[Appvita](https://www.appvita.com/)** — Web application discovery and listing resource; verify activity.
 
-49. **[Apps Listo](https://appslisto.com/submit-your-app/)** — App listing platform featuring mobile and digital applications.
+50. **[Apps Listo](https://appslisto.com/submit-your-app/)** — App listing platform featuring mobile and digital applications.
 
-50. **[Apps Mamma](https://appsmamma.com/submit-your-app/)** — Historical mobile app discovery and submission website.
+51. **[Apps Mamma](https://appsmamma.com/submit-your-app/)** — Historical mobile app discovery and submission website.
 
-51. **[AppsThunder](https://appsthunder.com/submit-your-app/)** — Historical mobile application submission directory.
+52. **[AppsThunder](https://appsthunder.com/submit-your-app/)** — Historical mobile application submission directory.
 
-52. **[Micro SaaS Examples](https://www.microsaasexamples.com/)** — Collection of micro-SaaS products and business examples for founders.
+53. **[Micro SaaS Examples](https://www.microsaasexamples.com/)** — Collection of micro-SaaS products and business examples for founders.
 
-53. **[Postmake](https://postmake.io/submit)** — Curated software and tools directory with product submissions.
+54. **[Postmake](https://postmake.io/submit)** — Curated software and tools directory with product submissions.
 
-54. **[SaaSRow](https://saasrow.com/)** — SaaS discovery directory; check its current availability.
+55. **[SaaSRow](https://saasrow.com/)** — SaaS discovery directory; check its current availability.
 
-55. **[Simple Lister](https://simplelister.com/)** — Startup and product listing resource; verify its current submission process.
+56. **[Simple Lister](https://simplelister.com/)** — Startup and product listing resource; verify its current submission process.
 
-56. **[Startup Inspire](https://www.startupinspire.com/submit)** — Startup showcase platform featuring products and businesses.
+57. **[Startup Inspire](https://www.startupinspire.com/submit)** — Startup showcase platform featuring products and businesses.
 
-57. **[Startup Tabs](https://startuptabs.com/)** — Historical startup and website discovery platform.
+58. **[Startup Tabs](https://startuptabs.com/)** — Historical startup and website discovery platform.
 
-58. **[Startup Tracker](https://startuptracker.io/)** — Resource for discovering and tracking startup companies.
+59. **[Startup Tracker](https://startuptracker.io/)** — Resource for discovering and tracking startup companies.
 
-59. **[Startups Gallery](https://startups.gallery/)** — Gallery-style startup discovery website featuring emerging products.
+60. **[Startups Gallery](https://startups.gallery/)** — Gallery-style startup discovery website featuring emerging products.
 
 ---
 
@@ -188,51 +190,51 @@ Don't know where to begin? Choose the category that fits your product.
 
 **23 platforms · Best for:** B2B SaaS, software comparisons, customer reviews, and purchase-intent discovery.
 
-60. **[AlternativeTo](https://alternativeto.net/)** — Get discovered by users looking for alternatives to popular software.
+61. **[AlternativeTo](https://alternativeto.net/)** — Get discovered by users looking for alternatives to popular software.
 
-61. **[Alternative.me](https://alternative.me/)** — Software alternatives and comparison platform for product discovery.
+62. **[Alternative.me](https://alternative.me/)** — Software alternatives and comparison platform for product discovery.
 
-62. **[SaaSHub](https://www.saashub.com/)** — SaaS discovery platform featuring alternatives, comparisons, and product recommendations.
+63. **[SaaSHub](https://www.saashub.com/)** — SaaS discovery platform featuring alternatives, comparisons, and product recommendations.
 
-63. **[G2](https://www.g2.com/)** — B2B software marketplace featuring reviews, product comparisons, and business software categories.
+64. **[G2](https://www.g2.com/)** — B2B software marketplace featuring reviews, product comparisons, and business software categories.
 
-64. **[Capterra](https://www.capterra.com/vendors/sign-up)** — Software directory helping businesses discover and compare software solutions.
+65. **[Capterra](https://www.capterra.com/vendors/sign-up)** — Software directory helping businesses discover and compare software solutions.
 
-65. **[GetApp](https://www.getapp.com/)** — Business software directory focused on reviews and product discovery.
+66. **[GetApp](https://www.getapp.com/)** — Business software directory focused on reviews and product discovery.
 
-66. **[Software Advice](https://www.softwareadvice.com/)** — Software recommendations and comparisons for business buyers.
+67. **[Software Advice](https://www.softwareadvice.com/)** — Software recommendations and comparisons for business buyers.
 
-67. **[Crozdesk](https://www.crozdesk.com/)** — Software discovery and comparison platform featuring business tools.
+68. **[Crozdesk](https://www.crozdesk.com/)** — Software discovery and comparison platform featuring business tools.
 
-68. **[TrustRadius](https://www.trustradius.com/)** — B2B software review platform helping customers evaluate products.
+69. **[TrustRadius](https://www.trustradius.com/)** — B2B software review platform helping customers evaluate products.
 
-69. **[SoftwareSuggest](https://www.softwaresuggest.com/)** — Business software marketplace featuring product listings and reviews.
+70. **[SoftwareSuggest](https://www.softwaresuggest.com/)** — Business software marketplace featuring product listings and reviews.
 
-70. **[FinancesOnline](https://financesonline.com/)** — Business software reviews, comparisons, and product research.
+71. **[FinancesOnline](https://financesonline.com/)** — Business software reviews, comparisons, and product research.
 
-71. **[SaaSWorthy](https://www.saasworthy.com/)** — SaaS reviews, product comparisons, and alternatives.
+72. **[SaaSWorthy](https://www.saasworthy.com/)** — SaaS reviews, product comparisons, and alternatives.
 
-72. **[GoodFirms](https://www.goodfirms.co/)** — Software and service provider directory featuring company profiles and reviews.
+73. **[GoodFirms](https://www.goodfirms.co/)** — Software and service provider directory featuring company profiles and reviews.
 
-73. **[Clutch](https://clutch.co/)** — B2B service provider directory, particularly useful for agencies and software development businesses.
+74. **[Clutch](https://clutch.co/)** — B2B service provider directory, particularly useful for agencies and software development businesses.
 
-74. **[DesignRush](https://www.designrush.com/)** — Agency, technology service, and software discovery platform.
+75. **[DesignRush](https://www.designrush.com/)** — Agency, technology service, and software discovery platform.
 
-75. **[Discover Cloud](https://www.discovercloud.com/become-a-vendor)** — Historical business software directory and vendor submission page.
+76. **[Discover Cloud](https://www.discovercloud.com/become-a-vendor)** — Historical business software directory and vendor submission page.
 
-76. **[eBool](https://www.ebool.com/submit)** — Software discovery platform featuring business tools and alternatives.
+77. **[eBool](https://www.ebool.com/submit)** — Software discovery platform featuring business tools and alternatives.
 
-77. **[Slant](https://www.slant.co/)** — Community-driven product comparisons and software recommendations.
+78. **[Slant](https://www.slant.co/)** — Community-driven product comparisons and software recommendations.
 
-78. **[SimilarSiteSearch](https://www.similarsitesearch.com/tips.html)** — Resource for discovering websites similar to existing services; not necessarily a direct submission platform.
+79. **[SimilarSiteSearch](https://www.similarsitesearch.com/tips.html)** — Resource for discovering websites similar to existing services; not necessarily a direct submission platform.
 
-79. **[App Rater](https://apprater.net/add/)** — Historical app discovery and rating platform with an app submission page.
+80. **[App Rater](https://apprater.net/add/)** — Historical app discovery and rating platform with an app submission page.
 
-80. **[Appoid](https://appiod.com/submit-app-for-review/)** — Historical app review submission website.
+81. **[Appoid](https://appiod.com/submit-app-for-review/)** — Historical app review submission website.
 
-81. **[appPicker](https://www.apppicker.com/)** — Mobile application discovery and editorial review website.
+82. **[appPicker](https://www.apppicker.com/)** — Mobile application discovery and editorial review website.
 
-82. **[Web App Rater](https://webapprater.com/submit-your-web-application-for-review-html)** — Historical web application review and submission resource.
+83. **[Web App Rater](https://webapprater.com/submit-your-web-application-for-review-html)** — Historical web application review and submission resource.
 
 ---
 
@@ -240,43 +242,43 @@ Don't know where to begin? Choose the category that fits your product.
 
 **19 platforms · Best for:** AI-powered applications, agents, LLM tools, automation products, and AI SaaS.
 
-83. **[There's An AI For That](https://theresanaiforthat.com/)** — AI tools directory organized around tasks and use cases.
+84. **[There's An AI For That](https://theresanaiforthat.com/)** — AI tools directory organized around tasks and use cases.
 
-84. **[Futurepedia](https://www.futurepedia.io/)** — AI tools discovery platform featuring applications and educational resources.
+85. **[Futurepedia](https://www.futurepedia.io/)** — AI tools discovery platform featuring applications and educational resources.
 
-85. **[Toolify](https://www.toolify.ai/)** — AI tools directory organizing products by functionality and category.
+86. **[Toolify](https://www.toolify.ai/)** — AI tools directory organizing products by functionality and category.
 
-86. **[FutureTools](https://www.futuretools.io/)** — Curated AI products, tools, and AI-related news.
+87. **[FutureTools](https://www.futuretools.io/)** — Curated AI products, tools, and AI-related news.
 
-87. **[Aixploria](https://www.aixploria.com/)** — AI tools directory with a broad selection of use cases and categories.
+88. **[Aixploria](https://www.aixploria.com/)** — AI tools directory with a broad selection of use cases and categories.
 
-88. **[AI Tool Hunt](https://www.aitoolhunt.com/)** — Discovery platform featuring new and existing AI applications.
+89. **[AI Tool Hunt](https://www.aitoolhunt.com/)** — Discovery platform featuring new and existing AI applications.
 
-89. **[Insidr.ai](https://insidr.ai/)** — AI product discovery resource and curated tools collection.
+90. **[Insidr.ai](https://insidr.ai/)** — AI product discovery resource and curated tools collection.
 
-90. **[AI Tools Arena](https://aitoolsarena.com/)** — AI tool listings and comparisons for discovering applications.
+91. **[AI Tools Arena](https://aitoolsarena.com/)** — AI tool listings and comparisons for discovering applications.
 
-91. **[TopAI.tools](https://topai.tools/)** — AI tools directory featuring categorized products and discovery features.
+92. **[TopAI.tools](https://topai.tools/)** — AI tools directory featuring categorized products and discovery features.
 
-92. **[Easy With AI](https://easywithai.com/)** — AI tools directory organized to help users find applications for specific tasks.
+93. **[Easy With AI](https://easywithai.com/)** — AI tools directory organized to help users find applications for specific tasks.
 
-93. **[AllThingsAI](https://allthingsai.com/)** — AI product collection featuring tools and AI-related content.
+94. **[AllThingsAI](https://allthingsai.com/)** — AI product collection featuring tools and AI-related content.
 
-94. **[AI Tools Club](https://aitoolsclub.com/)** — Curated AI tools directory for discovering applications.
+95. **[AI Tools Club](https://aitoolsclub.com/)** — Curated AI tools directory for discovering applications.
 
-95. **[AIWore](https://aiwore.com/)** — AI tools directory from the original collection; verify activity.
+96. **[AIWore](https://aiwore.com/)** — AI tools directory from the original collection; verify activity.
 
-96. **[AI Scout](https://aiscout.net/)** — AI tools search and discovery directory.
+97. **[AI Scout](https://aiscout.net/)** — AI tools search and discovery directory.
 
-97. **[AIDirectory.io](https://aidirectory.io/)** — Directory focused on AI applications and tools.
+98. **[AIDirectory.io](https://aidirectory.io/)** — Directory focused on AI applications and tools.
 
-98. **[AIToolNet](https://www.aitoolnet.com/)** — AI tools directory for discovering AI-powered services.
+99. **[AIToolNet](https://www.aitoolnet.com/)** — AI tools directory for discovering AI-powered services.
 
-99. **[AITools.fyi](https://aitools.fyi/)** — AI applications directory featuring a collection of tools.
+100. **[AITools.fyi](https://aitools.fyi/)** — AI applications directory featuring a collection of tools.
 
-100. **[SaaS AI Tools](https://www.saasaitools.com/)** — Directory focused on AI-powered SaaS applications.
+101. **[SaaS AI Tools](https://www.saasaitools.com/)** — Directory focused on AI-powered SaaS applications.
 
-101. **[AI Collection](https://www.thataicollection.com/)** — Curated database of AI tools organized by category.
+102. **[AI Collection](https://www.thataicollection.com/)** — Curated database of AI tools organized by category.
 
 ---
 
@@ -286,35 +288,35 @@ Don't know where to begin? Choose the category that fits your product.
 
 > These are primarily editorial destinations. Coverage is not guaranteed, and several do not accept ordinary directory submissions.
 
-102. **[ArcticStartup](https://arcticstartup.com/)** — Startup publication covering technology companies and founders, especially in Northern Europe.
+103. **[ArcticStartup](https://arcticstartup.com/)** — Startup publication covering technology companies and founders, especially in Northern Europe.
 
-103. **[Built In Chicago](https://www.builtinchicago.org/send-us-tip)** — Regional technology publication covering startups and businesses in Chicago.
+104. **[Built In Chicago](https://www.builtinchicago.org/send-us-tip)** — Regional technology publication covering startups and businesses in Chicago.
 
-104. **[GeekWire](https://geekwire.com/startup-list/)** — Technology and startup news publication covering emerging businesses.
+105. **[GeekWire](https://geekwire.com/startup-list/)** — Technology and startup news publication covering emerging businesses.
 
-105. **[Inc42](https://inc42.com/startup-submission/)** — Indian technology and startup publication featuring company stories and industry news.
+106. **[Inc42](https://inc42.com/startup-submission/)** — Indian technology and startup publication featuring company stories and industry news.
 
-106. **[HackerNoon](https://hackernoon.com/)** — Technology publishing platform for founder stories, technical tutorials, and startup insights.
+107. **[HackerNoon](https://hackernoon.com/)** — Technology publishing platform for founder stories, technical tutorials, and startup insights.
 
-107. **[MakeUseOf](https://www.makeuseof.com/about/)** — Consumer technology publication covering useful applications and digital products.
+108. **[MakeUseOf](https://www.makeuseof.com/about/)** — Consumer technology publication covering useful applications and digital products.
 
-108. **[Netted](https://www.netted.net/contact-us/)** — Historical digital product discovery newsletter; verify current activity.
+109. **[Netted](https://www.netted.net/contact-us/)** — Historical digital product discovery newsletter; verify current activity.
 
-109. **[NextBigWhat](https://nextbigwhat.com/)** — Technology, entrepreneurship, and startup news resource.
+110. **[NextBigWhat](https://nextbigwhat.com/)** — Technology, entrepreneurship, and startup news resource.
 
-110. **[SnapMunk](https://www.snapmunk.com/submit-your-startup/)** — Historical startup news and product submission website.
+111. **[SnapMunk](https://www.snapmunk.com/submit-your-startup/)** — Historical startup news and product submission website.
 
-111. **[Starter Story](https://starterstory.com/)** — Founder interviews and business case studies highlighting entrepreneurial experiences.
+112. **[Starter Story](https://starterstory.com/)** — Founder interviews and business case studies highlighting entrepreneurial experiences.
 
-112. **[Startup Beat](https://startupbeat.com/startup-beat-featured-startup-pitch-guidelines/)** — Startup news platform with historical pitching guidelines for featured stories.
+113. **[Startup Beat](https://startupbeat.com/startup-beat-featured-startup-pitch-guidelines/)** — Startup news platform with historical pitching guidelines for featured stories.
 
-113. **[State of Tech](https://stateoftech.net/advertise?submit-an-app-for-review)** — Historical tech publication with app-review opportunities.
+114. **[State of Tech](https://stateoftech.net/advertise?submit-an-app-for-review)** — Historical tech publication with app-review opportunities.
 
-114. **[Tabscape](https://www.tapscape.com/)** — Technology and mobile application news and reviews.
+115. **[Tabscape](https://www.tapscape.com/)** — Technology and mobile application news and reviews.
 
-115. **[Tech Pluto](https://www.techpluto.com/submit-a-startup/)** — Technology publication featuring startup stories and industry coverage.
+116. **[Tech Pluto](https://www.techpluto.com/submit-a-startup/)** — Technology publication featuring startup stories and industry coverage.
 
-116. **[The Changelog](https://github.com/thechangelog/ping)** — Developer-focused media platform accepting project suggestions for potential coverage.
+117. **[The Changelog](https://github.com/thechangelog/ping)** — Developer-focused media platform accepting project suggestions for potential coverage.
 
 ---
 
@@ -322,19 +324,19 @@ Don't know where to begin? Choose the category that fits your product.
 
 **7 platforms · Best for:** Startup visibility, company profiles, ecosystem networking, and investor research.
 
-117. **[AngelList](https://angel.co/)** — Startup and venture ecosystem platform; check its current services rather than assuming a general startup submission flow.
+118. **[AngelList](https://angel.co/)** — Startup and venture ecosystem platform; check its current services rather than assuming a general startup submission flow.
 
-118. **[Crunchbase](https://www.crunchbase.com/)** — Company database featuring startups, funding information, and business profiles.
+119. **[Crunchbase](https://www.crunchbase.com/)** — Company database featuring startups, funding information, and business profiles.
 
-119. **[F6S](https://www.f6s.com/)** — Founder ecosystem with startup programs, company profiles, and networking opportunities.
+120. **[F6S](https://www.f6s.com/)** — Founder ecosystem with startup programs, company profiles, and networking opportunities.
 
-120. **[Gust](https://www.gust.com/)** — Startup fundraising and investor relationship platform.
+121. **[Gust](https://www.gust.com/)** — Startup fundraising and investor relationship platform.
 
-121. **[Vator](https://www.vator.tv/)** — Startup-focused network and entrepreneurial news resource.
+122. **[Vator](https://www.vator.tv/)** — Startup-focused network and entrepreneurial news resource.
 
-122. **[StartupBlink](https://www.startupblink.com/)** — Global startup ecosystem mapping and startup discovery platform.
+123. **[StartupBlink](https://www.startupblink.com/)** — Global startup ecosystem mapping and startup discovery platform.
 
-123. **[Tech Map](https://thetechmap.com/)** — Technology company discovery and mapping resource; verify current activity.
+124. **[Tech Map](https://thetechmap.com/)** — Technology company discovery and mapping resource; verify current activity.
 
 ---
 
@@ -342,19 +344,19 @@ Don't know where to begin? Choose the category that fits your product.
 
 **7 platforms · Best for:** Landing-page showcases, specialist product discovery, and finding more directories.
 
-124. **[Land-book](https://land-book.com/guidelines)** — Showcase well-designed landing pages in a website inspiration gallery.
+125. **[Land-book](https://land-book.com/guidelines)** — Showcase well-designed landing pages in a website inspiration gallery.
 
-125. **[StackShare](https://stackshare.io/)** — Share technology stacks and discover tools used by software teams.
+126. **[StackShare](https://stackshare.io/)** — Share technology stacks and discover tools used by software teams.
 
-126. **[Startup Benchmarks](https://www.startupbenchmarks.com/)** — Startup metrics and benchmarking resource rather than a traditional launch platform.
+127. **[Startup Benchmarks](https://www.startupbenchmarks.com/)** — Startup metrics and benchmarking resource rather than a traditional launch platform.
 
-127. **[Saijo's Tools List](https://saijogeorge.com/best-marketing-tools/)** — Curated marketing software resource useful for researching relevant tool categories.
+128. **[Saijo's Tools List](https://saijogeorge.com/best-marketing-tools/)** — Curated marketing software resource useful for researching relevant tool categories.
 
-128. **[Submit.co](https://submit.co/)** — Directory of startup submission resources for finding additional promotional destinations.
+129. **[Submit.co](https://submit.co/)** — Directory of startup submission resources for finding additional promotional destinations.
 
-129. **[dir.directory](https://dir.directory/)** — Directory of directories that may help founders discover niche listing opportunities.
+130. **[dir.directory](https://dir.directory/)** — Directory of directories that may help founders discover niche listing opportunities.
 
-130. **[GrowthList](https://growthlist.co/)** — Directory focused on marketing and growth-related resources and products.
+131. **[GrowthList](https://growthlist.co/)** — Directory focused on marketing and growth-related resources and products.
 
 ---
 
@@ -364,15 +366,15 @@ Don't know where to begin? Choose the category that fits your product.
 
 > Many deal marketplaces involve revenue sharing, negotiated promotions, or specific partner requirements. Review the economics before applying.
 
-131. **[AppSumo](https://www.appsumo.com/)** — Software deals marketplace helping SaaS companies reach small-business buyers.
+132. **[AppSumo](https://www.appsumo.com/)** — Software deals marketplace helping SaaS companies reach small-business buyers.
 
-132. **[Dealify](https://dealify.com/)** — SaaS promotional deals and software discovery marketplace.
+133. **[Dealify](https://dealify.com/)** — SaaS promotional deals and software discovery marketplace.
 
-133. **[PitchGround](https://www.pitchground.com/)** — Software marketplace featuring SaaS promotions and lifetime deals.
+134. **[PitchGround](https://www.pitchground.com/)** — Software marketplace featuring SaaS promotions and lifetime deals.
 
-134. **[StackSocial](https://www.stacksocial.com/)** — Marketplace featuring software, technology, and digital product deals.
+135. **[StackSocial](https://www.stacksocial.com/)** — Marketplace featuring software, technology, and digital product deals.
 
-135. **[SaaSGang](https://saasgang.io/)** — SaaS deal marketplace from the original collection; verify current partner opportunities.
+136. **[SaaSGang](https://saasgang.io/)** — SaaS deal marketplace from the original collection; verify current partner opportunities.
 
 ---
 
@@ -382,43 +384,43 @@ Don't know where to begin? Choose the category that fits your product.
 
 > **Important:** Reddit communities have different self-promotion policies. Read the rules before posting. Share something useful, ask for feedback where appropriate, and avoid mass-posting the same promotional content.
 
-136. **[r/AlphaandBetausers](https://www.reddit.com/r/alphaandbetausers/)** — Recruit early testers and collect feedback on unfinished products.
+137. **[r/AlphaandBetausers](https://www.reddit.com/r/alphaandbetausers/)** — Recruit early testers and collect feedback on unfinished products.
 
-137. **[r/buildinpublic](https://www.reddit.com/r/buildinpublic/)** — Share product development updates and your startup journey.
+138. **[r/buildinpublic](https://www.reddit.com/r/buildinpublic/)** — Share product development updates and your startup journey.
 
-138. **[r/Coupons](https://www.reddit.com/r/coupons/)** — Share eligible product discounts where promotional posts are allowed.
+139. **[r/Coupons](https://www.reddit.com/r/coupons/)** — Share eligible product discounts where promotional posts are allowed.
 
-139. **[r/Design_Critiques](https://www.reddit.com/r/design_critiques/)** — Get feedback on product interfaces, websites, and visual design.
+140. **[r/Design_Critiques](https://www.reddit.com/r/design_critiques/)** — Get feedback on product interfaces, websites, and visual design.
 
-140. **[r/Entrepreneur](https://www.reddit.com/r/entrepreneur/)** — Discuss startup challenges, business strategies, and entrepreneurship.
+141. **[r/Entrepreneur](https://www.reddit.com/r/entrepreneur/)** — Discuss startup challenges, business strategies, and entrepreneurship.
 
-141. **[r/EntrepreneurRideAlong](https://www.reddit.com/r/EntrepreneurRideAlong/)** — Share your business-building journey and discuss lessons learned.
+142. **[r/EntrepreneurRideAlong](https://www.reddit.com/r/EntrepreneurRideAlong/)** — Share your business-building journey and discuss lessons learned.
 
-142. **[r/IMadeThis](https://www.reddit.com/r/imadethis/)** — Showcase something you built and receive community reactions.
+143. **[r/IMadeThis](https://www.reddit.com/r/imadethis/)** — Showcase something you built and receive community reactions.
 
-143. **[r/IndieBiz](https://www.reddit.com/r/indiebiz/)** — Discuss independent businesses, side projects, and entrepreneurship.
+144. **[r/IndieBiz](https://www.reddit.com/r/indiebiz/)** — Discuss independent businesses, side projects, and entrepreneurship.
 
-144. **[r/indiehackers](https://www.reddit.com/r/indiehackers/)** — Connect with independent makers and discuss startup-building progress.
+145. **[r/indiehackers](https://www.reddit.com/r/indiehackers/)** — Connect with independent makers and discuss startup-building progress.
 
-145. **[r/LadyBusiness](https://www.reddit.com/r/ladybusiness/)** — Community discussing women-led businesses and entrepreneurial experiences.
+146. **[r/LadyBusiness](https://www.reddit.com/r/ladybusiness/)** — Community discussing women-led businesses and entrepreneurial experiences.
 
-146. **[r/microsaas](https://www.reddit.com/r/microsaas/)** — Discuss micro-SaaS products, business models, and growth challenges.
+147. **[r/microsaas](https://www.reddit.com/r/microsaas/)** — Discuss micro-SaaS products, business models, and growth challenges.
 
-147. **[r/plugyourproduct](https://www.reddit.com/r/plugyourproduct/)** — Product-promotion-oriented community for sharing your startup.
+148. **[r/plugyourproduct](https://www.reddit.com/r/plugyourproduct/)** — Product-promotion-oriented community for sharing your startup.
 
-148. **[r/RoastMyStartup](https://www.reddit.com/r/roastmystartup/)** — Request candid feedback on your startup, product, or landing page.
+149. **[r/RoastMyStartup](https://www.reddit.com/r/roastmystartup/)** — Request candid feedback on your startup, product, or landing page.
 
-149. **[r/SaaS](https://www.reddit.com/r/SaaS/)** — Discuss SaaS growth, pricing, customer acquisition, and product development.
+150. **[r/SaaS](https://www.reddit.com/r/SaaS/)** — Discuss SaaS growth, pricing, customer acquisition, and product development.
 
-150. **[r/shamelessplug](https://www.reddit.com/r/shamelessplug/)** — Share promotional content within the community's posting rules.
+151. **[r/shamelessplug](https://www.reddit.com/r/shamelessplug/)** — Share promotional content within the community's posting rules.
 
-151. **[r/SideProject](https://www.reddit.com/r/sideproject/)** — Showcase an independently built product or side project.
+152. **[r/SideProject](https://www.reddit.com/r/sideproject/)** — Showcase an independently built product or side project.
 
-152. **[r/SmallBusiness](https://www.reddit.com/r/smallbusiness/)** — Discuss operations, marketing, and growth for small businesses.
+153. **[r/SmallBusiness](https://www.reddit.com/r/smallbusiness/)** — Discuss operations, marketing, and growth for small businesses.
 
-153. **[r/Startups](https://www.reddit.com/r/startups/)** — Founder discussions, startup advice, and designated promotional opportunities.
+154. **[r/Startups](https://www.reddit.com/r/startups/)** — Founder discussions, startup advice, and designated promotional opportunities.
 
-154. **[r/thesidehustle](https://www.reddit.com/r/thesidehustle/)** — Community discussing side businesses and independent projects.
+155. **[r/thesidehustle](https://www.reddit.com/r/thesidehustle/)** — Community discussing side businesses and independent projects.
 
 ---
 
@@ -483,7 +485,7 @@ When your product improves, update screenshots, descriptions, features, and rele
 
 | Category | Count |
 |---|---:|
-| Launch platforms & beta discovery | 25 |
+| Launch platforms & beta discovery | 26 |
 | Founder communities & publishing | 10 |
 | Startup & SaaS directories | 24 |
 | Software reviews & comparisons | 23 |
@@ -493,9 +495,9 @@ When your product improves, update screenshots, descriptions, features, and rele
 | Design & specialist resources | 7 |
 | SaaS deals & marketplaces | 5 |
 | Reddit communities | 19 |
-| **Total** | **154** |
+| **Total** | **155** |
 
-**Important:** All 154 entries appear once in this directory. Inclusion does not mean a platform is currently active, free, accepting submissions, or guaranteed to provide exposure.
+**Important:** All 155 entries appear once in this directory. Inclusion does not mean a platform is currently active, free, accepting submissions, or guaranteed to provide exposure.
 
 ---
 
