@@ -18,7 +18,7 @@ Don't know where to begin? Choose the category that fits your product.
 
 | Building a... | Start with |
 |---|---|
-| SaaS product | Product Hunt, Uneed, BetaList |
+| SaaS product | Product Hunt, Uneed, BetaList, [RankInPublic](https://rankinpublic.xyz) (DR 55, keyless Agent API `/api/agent/submit`) |
 | AI tool or agent | There's An AI For That, Futurepedia, Toolify |
 | Developer tool | Show HN, DevHunt, DEV Community |
 | B2B software | G2, Capterra, AlternativeTo |
